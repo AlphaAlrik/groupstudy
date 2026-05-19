@@ -1,0 +1,39 @@
+🔴 Critical Fixes Available:
+Fix duplicate get_conversation function in crud.py (quick delete)
+
+Fix file URL generation for consistent image/file loading
+
+Add proper AI chat integration (connect to your external API or OpenAI)
+
+Fix email OTP verification flow (already partially fixed with /verify-and-update)
+
+🟡 Feature Improvements:
+Add real-time typing indicators (currently polls every 2 seconds)
+
+Implement push notifications with Firebase (backend has Firebase service ready)
+
+Add message read receipts for direct messages
+
+Improve file upload validation and security
+
+Add user presence/online status
+
+🟢 Enhancements:
+Add pagination to all list endpoints
+
+Implement caching for frequently accessed data
+
+Add rate limiting to prevent abuse
+
+Improve error handling with more specific error codes
+
+Add API documentation improvements
+
+🐛 Bug Fixes:
+Fix role-based permissions (class rep vs student access)
+
+Fix task status updates not reflecting correctly
+
+Fix notification duplication issue
+
+Fix group member count accuracy
